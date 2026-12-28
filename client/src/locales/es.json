@@ -131,7 +131,7 @@
   },
   "donationWelcomePopUp": {
     "title": "Bienvenido a FATV",
-    "message": "Usa este boton para donar <1/> siempre estará a tu lado derecho.",
+    "message": "Usa este botón para donar <1/> siempre estará a tu lado derecho.",
     "donateButton": "Donar ahora",
     "alt_javi": "Javi señalando icono de moneda para realizar una donación a la Fundación Antivirus para la Deserción"
   },
